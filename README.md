@@ -1,6 +1,6 @@
 # Infrastructure Engineering Labs
 
-Welcome to my Infrastructure Engineering Labs repository!
+Welcome to my repository!
 
 This is where I document my hands-on learning and projects as I work toward becoming an Infrastructure Engineer.
 
