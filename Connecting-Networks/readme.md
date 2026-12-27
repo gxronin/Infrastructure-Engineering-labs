@@ -44,6 +44,8 @@ I practiced identifying the differences between:
 - **Multimode fiber:** Used for fiber connections over shorter distances.
 - **Single-mode fiber:** Used for longer-distance fiber connections.
 
+**Network Topology:** Hybrid Topology, A combination of point-to-point and hierarchical/tree connections, with interconnected switches.
+
 I also learned that Auto-MDIX can automatically adjust transmit and receive pairs on compatible Ethernet interfaces. However, this exercise assumes Auto-MDIX is disabled or unsupported, so selecting the correct cable is important.
 
 ## My Takeaway
